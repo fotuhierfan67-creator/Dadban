@@ -1,0 +1,31 @@
+name: درخواست دریافت دادبان
+description: درخواست مجوز دریافت نسخه آزمایشی
+title: "درخواست دریافت دادبان"
+body:
+  - type: markdown
+    attributes:
+      value: "این درخواست عمومی است. نام واقعی، شماره تماس، ایمیل خصوصی و اطلاعات پرونده را وارد نکنید."
+  - type: dropdown
+    id: role
+    attributes:
+      label: حوزه فعالیت
+      options:
+        - وکیل یا کارآموز
+        - پژوهشگر یا دانشجو
+        - سایر
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: هدف استفاده
+      description: بدون اطلاعات شخصی یا محرمانه
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: شرایط آزمایشی
+      options:
+        - label: می‌پذیرم فقط با داده فرضی آزمایش کنم و بدون اجازه مالک فایل را بازنشر نکنم.
+          required: true
